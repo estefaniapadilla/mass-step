@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated/intermediate files
+temp_files/
+images/
+cosmology/
+
+# External dependencies (install separately)
+templates/
+fsps/
+
+# Model outputs (large binary files)
+*.h5
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Large external data files
+external_files/*.fits
+external_files/*.npy
+temp_files/*.pkl
